@@ -1,0 +1,20 @@
+# Environments & secrets
+.env
+.env.*
+!.env.example
+myenv/
+.venv/
+venv/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Databases & logs
+*.db
+*.sqlite3
+*.log
